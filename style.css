@@ -53,3 +53,8 @@ ul {
     justify-content: space-between;
     row-gap: 30px;
 }
+
+.btn:hover{
+    box-shadow:  -5px -5px 8px black;
+
+}
