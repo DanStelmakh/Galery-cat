@@ -1,6 +1,7 @@
 body {
     margin: 0;
     padding: 0;
+    
 }
 
 ul {
@@ -18,6 +19,7 @@ ul {
     background-color: #0890ff;
     padding-bottom: 15px;
     padding-top: 15px;
+     background-image: linear-gradient(to right, red, blueviolet, blue);
 }
 
 .header-menu {
@@ -56,5 +58,4 @@ ul {
 
 .btn:hover{
     box-shadow:  -5px -5px 8px black;
-
 }
