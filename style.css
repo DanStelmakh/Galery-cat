@@ -1,7 +1,7 @@
 body {
     margin: 0;
     padding: 0;
-    
+    background-image: linear-gradient(to right, blue, blueviolet, red);
 }
 
 ul {
@@ -16,10 +16,10 @@ ul {
 }
 
 .header {
-    background-color: #0890ff;
+    /* background-color: #0890ff; */
     padding-bottom: 15px;
     padding-top: 15px;
-     background-image: linear-gradient(to right, red, blueviolet, blue);
+     
 }
 
 .header-menu {
@@ -44,7 +44,8 @@ ul {
 }
 
 .gallery{
-    background-color: beige;
+    /* background-color: beige; */
+     background-image: linear-gradient(to right, red, blueviolet, blue);
     padding-top: 40px;
     padding-bottom: 40px;
 }
@@ -57,5 +58,19 @@ ul {
 }
 
 .btn:hover{
-    box-shadow:  -5px -5px 8px black;
+    box-shadow:  0px 0px 90px 50px black;
+}
+.btn-container{
+    display: flex;
+    justify-content: center;
+
+}
+.btn{
+    margin-top: 50px;
+    padding: 25px;
+    background-color: yellow;
+    border-radius: 15px;
+    font-size: 20px;
+
+
 }
