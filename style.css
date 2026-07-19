@@ -71,6 +71,8 @@ ul {
     background-color: yellow;
     border-radius: 15px;
     font-size: 20px;
+}
 
-
+.gallery-item:hover{
+    box-shadow: 20px 20px 25px 30px gray;
 }
